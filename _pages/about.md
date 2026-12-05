@@ -33,6 +33,12 @@ I am Jinyue Li, an integrated Ph.D. student in the Department of Electronic En
 ### **Reviewer, Expert Systems (2026–Present)**
 ### **Reviewer, ICLR (2027, ×4)**
 
+## 🔥 Recent Research
+
+### **NeurIPS** (*Conference*) | 2026, <span style="color: red; font-weight: bold;">CCF-A</span>
+**MedVIGOR: Visual Evidence Internalization for Observation-Driven Reasoning in Medical VLMs**
+Yuan Wu, Jiayu Qian†, Sipeng Wu, Songpan Gao, Ruiming Ye, Zongxian Yang, **JinYue Li**, Qiankun Li, Yang Liu
+
 ## ✨ Publications
 
 ### **IEEE Transactions on Multimedia (TMM)** (*Journal*) | 2026, SCI, EI, IF-9.9, **JCR Q1**, <span style="color: red; font-weight: bold;">CCF-A</span>
